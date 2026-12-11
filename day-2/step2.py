@@ -15,7 +15,7 @@ def solve(inp: str) -> int:
             else:
                 cursor += 1
         
-        index  += 1
+        index += 1
         if index == wp_len:
             index = 0
 
